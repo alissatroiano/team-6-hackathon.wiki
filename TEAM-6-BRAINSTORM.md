@@ -25,3 +25,7 @@ Emphasis on **team-building** and **remote work** (which is timely b/c of pandem
 - Frequencies to match chakras, include music maybe, also idea about glands in our body (main 8 glands? )
 
 - Face Yoga is easy to use, something connected to physical activities
+
+## Science - Medical aspect ##
+
+- Studies show that people who are more socially connected are healthier and live longer - ideas to increase creating connections
