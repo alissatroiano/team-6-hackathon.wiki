@@ -14,4 +14,10 @@ Emphasis on **team-building** and **remote work** (which is timely b/c of pandem
 
 - Schedule/reminder
 
-- 
+## Boom Chakra Chakra
+
+** Chakras **
+
+- 7 chakras, 7 days of the week
+
+- Perhaps let user pick an activity based on which chakra needs healing
