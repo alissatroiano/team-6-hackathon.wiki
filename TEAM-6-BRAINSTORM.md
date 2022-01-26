@@ -21,3 +21,5 @@ Emphasis on **team-building** and **remote work** (which is timely b/c of pandem
 - 7 chakras, 7 days of the week
 
 - Perhaps let user pick an activity based on which chakra needs healing
+
+- Frequencies to match chakras, include music maybe, also idea about glands in our body (main 8 glands? )
