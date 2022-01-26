@@ -29,3 +29,21 @@ Emphasis on **team-building** and **remote work** (which is timely b/c of pandem
 ## Science - Medical aspect ##
 
 - Studies show that people who are more socially connected are healthier and live longer - ideas to increase creating connections
+
+***
+
+## Things that generally make people feel good
+
+- Coloring
+
+- Quotes
+
+- Giving (gifts, kind words, charity, etc.)
+
+- Laughing
+
+- Napping
+
+- Meditating
+
+- Motivation
