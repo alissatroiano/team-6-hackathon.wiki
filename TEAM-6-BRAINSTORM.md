@@ -47,3 +47,9 @@ Emphasis on **team-building** and **remote work** (which is timely b/c of pandem
 - Meditating
 
 - Motivation
+
+
+## Suggestions for the name - 'BalanceMeApp', 'LiftMeApp', CenterMe
+## Login/ SignUp
+## Start with 3 Categories - focus, energy, engagement
+** 1 activity for the overall total score, or more activities, based on the score **
