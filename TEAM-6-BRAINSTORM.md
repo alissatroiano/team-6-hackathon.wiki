@@ -23,3 +23,5 @@ Emphasis on **team-building** and **remote work** (which is timely b/c of pandem
 - Perhaps let user pick an activity based on which chakra needs healing
 
 - Frequencies to match chakras, include music maybe, also idea about glands in our body (main 8 glands? )
+
+- Face Yoga is easy to use, something connected to physical activities
