@@ -34,20 +34,19 @@ Emphasis on **team-building** and **remote work** (which is timely b/c of pandem
 
 ## Things that generally make people feel good
 
-- Coloring
+- Coloring (HTML pages - printable.. **advanced** - click and fill)
 
-- Quotes
+- Motivational Quotes (Bootstrap modals with text)
 
 - Giving (gifts, kind words, charity, etc.)
 
-- Laughing
+- Laughing (Jokes - HTML text w/ CSS styles in BS modals, photos, memes, etc.)
 
-- Napping
+- Napping - (a modal with a countdown timer, 20 minutes)
 
-- Meditating
+- Snack (
 
-- Motivation
-
+- Meditating (a modal with embedded YouTube video of a 15 - 20 minute meditation)
 
 ## Suggestions for the name - 'BalanceMe(App)', 'LiftMe(App)', CenterMe
 ## Login/ SignUp
