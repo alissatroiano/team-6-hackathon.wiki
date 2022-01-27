@@ -53,3 +53,9 @@ Emphasis on **team-building** and **remote work** (which is timely b/c of pandem
 ## Login/ SignUp
 ## Start with 3 Categories - focus, energy, engagement
 ** 1 activity for the overall total score, or more activities, based on the score **
+
+- Some of the tasks involve:
+meditation, counting backwards from 100, things you see/hear/touch/smell=1 slow deep breath, letting go meditation, coloring tasks
+
+** wE-Care package **
+- a tip of the day, links for more wellbeing sites, online excersizes, laughter yoga, joke/picture of the day
