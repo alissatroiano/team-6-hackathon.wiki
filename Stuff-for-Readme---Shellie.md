@@ -33,6 +33,8 @@ The mood selector data could be collected, stored and fed back to the business p
 #### Gamification
 In order to encourage users to engage with wEshare, badges could be distributed to users who log in daily/more than once a day, interact with chat posts and complete micro-challenges.  Examples of badges could be “wellbeing enthusiast” for people who log in 2-3 times per week, “well-being master” for those who log in 5+ times a week, “wellbeing guru” for those who regularly post or interact with posts etc. 
 
+#### Links to other services
+It will be imported in the future to include links to external resources for help with mental wellbeing for those in need of immediate assistance.  This could be crisis lines, samaritans, informative sites about well being, and how to get help with addition etc.
 
 
 
