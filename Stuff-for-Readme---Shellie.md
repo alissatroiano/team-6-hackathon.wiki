@@ -32,3 +32,10 @@ The self-checking is an enhanced version of the mood selector.  This would inclu
 The mood selector data could be collected, stored and fed back to the business providing wEshare. This information could then be tracked and analysed to gain an understanding of how the vast majority of the employees are feeling.  Eg. 30% of the employees are feeling overwhelmed this week, 50% of employees are feeling disconnected this week, etc. The business could then use this information as a guide as to what kind of events/services the business could provide to their employees, e.g. organising some team building events if employees are disconnected or disengaged with their colleagues/work or  suggesting managers check in with all of their team members on an individual basis to check on individual well being and offer support.
 #### Gamification
 In order to encourage users to engage with wEshare, badges could be distributed to users who log in daily/more than once a day, interact with chat posts and complete micro-challenges.  Examples of badges could be “wellbeing enthusiast” for people who log in 2-3 times per week, “well-being master” for those who log in 5+ times a week, “wellbeing guru” for those who regularly post or interact with posts etc. 
+
+
+
+
+
+FOR THE CREDITS SECTION
+https://www.breatheandflow.org/youtube - Inspiration for activities came from the 30 day mindfulness challenge
